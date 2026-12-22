@@ -1,0 +1,187 @@
+/* Colours. Pick a palette by name in content.js, or change the values here.
+   In each pair the first colour is for light mode and the second for dark mode.
+   across: links and down spins    up: accents and up spins    third: k-NN particles    band: header    on: text on the header
+   tint1-3, glow, warm: the header animations */
+:root{color-scheme:light dark}
+:root,:root[data-palette=sand]{
+  --bg:light-dark(#f8efd9,#2b343e);
+  --ink:light-dark(#352f20,#f4eddd);
+  --soft:light-dark(#6a5f45,#c5c2b4);
+  --line:light-dark(#e0d0a8,#4a5663);
+  --across:light-dark(#22687f,#8ccbdb);
+  --up:light-dark(#d8693f,#f3a587);
+  --third:light-dark(#dd9c22,#ecc56c);
+  --band:light-dark(#f0ddb0,#36434f);
+  --on:light-dark(#3a3018,#ffffff);
+  --onsoft:light-dark(#5c4f2e,#e2ddcd);
+  --tint1:light-dark(#e7cf97,#435262);
+  --tint2:light-dark(#dbbc75,#54677a);
+  --tint3:light-dark(#c8a150,#6f859a);
+  --glow:light-dark(#2f8391,#92cdd6);
+  --warm:light-dark(#d8693f,#f2a587);
+}
+:root[data-palette=sky]{
+  --bg:light-dark(#fafdff,#14202c);
+  --ink:light-dark(#1d3246,#e6eef5);
+  --soft:light-dark(#526b82,#a4b5c5);
+  --line:light-dark(#d2e2ef,#2b3d4e);
+  --across:light-dark(#2f72b5,#84bdf0);
+  --up:light-dark(#ee8b6d,#f2a489);
+  --third:light-dark(#f2b640,#e6bd63);
+  --band:light-dark(#d8eaf9,#14293d);
+  --on:light-dark(#1b3550,#ffffff);
+  --onsoft:light-dark(#35536f,#d3e4f3);
+  --tint1:light-dark(#c6def2,#1b3751);
+  --tint2:light-dark(#acd0ec,#264b6c);
+  --tint3:light-dark(#86b8e0,#346591);
+  --glow:light-dark(#4f94cd,#8cc0ea);
+  --warm:light-dark(#ee9377,#e59d86);
+}
+:root[data-palette=lavender]{
+  --bg:light-dark(#fdfcff,#191724);
+  --ink:light-dark(#2b2748,#eceaf6);
+  --soft:light-dark(#655f86,#b0abc8);
+  --line:light-dark(#dfdaf0,#35314c);
+  --across:light-dark(#6556b5,#aca2f2);
+  --up:light-dark(#e67f8e,#f2a0ac);
+  --third:light-dark(#f0b95a,#e5bf72);
+  --band:light-dark(#e6e2f8,#25213f);
+  --on:light-dark(#2c2650,#ffffff);
+  --onsoft:light-dark(#4d4675,#dedaf3);
+  --tint1:light-dark(#d8d2f2,#302b52);
+  --tint2:light-dark(#c1b8e8,#3f396b);
+  --tint3:light-dark(#a498da,#554d8c);
+  --glow:light-dark(#7d6fc5,#b4aaeb);
+  --warm:light-dark(#e88c9a,#e0919d);
+}
+:root[data-palette=mint]{
+  --bg:light-dark(#fafefc,#13201c);
+  --ink:light-dark(#1c3a32,#e6f1ed);
+  --soft:light-dark(#4f6d64,#a3b9b1);
+  --line:light-dark(#cfe5dc,#2a3f38);
+  --across:light-dark(#22806a,#7ed0b8);
+  --up:light-dark(#ee8d68,#f3a686);
+  --third:light-dark(#f1bd4f,#e4c067);
+  --band:light-dark(#d8f0e6,#12322a);
+  --on:light-dark(#173c32,#ffffff);
+  --onsoft:light-dark(#325a4e,#d2e9e1);
+  --tint1:light-dark(#c5e6d9,#1a4238);
+  --tint2:light-dark(#a6d7c5,#24574a);
+  --tint3:light-dark(#7cc0a8,#337564);
+  --glow:light-dark(#46a288,#86d0b8);
+  --warm:light-dark(#ee9673,#e5a082);
+}
+:root[data-palette=teal]{
+  --bg:light-dark(#f6faf9,#101a1d);
+  --ink:light-dark(#1c2f35,#e6eeee);
+  --soft:light-dark(#526a70,#a3b6b9);
+  --line:light-dark(#cfdedd,#2b3d42);
+  --across:light-dark(#14707d,#72c5cd);
+  --up:light-dark(#e27d60,#f0a084);
+  --third:light-dark(#efc063,#dcb768);
+  --band:light-dark(#17505d,#0c2c34);
+  --on:light-dark(#ffffff,#ffffff);
+  --onsoft:light-dark(#d5e8ea,#d5e8ea);
+  --tint1:light-dark(#22616f,#143c46);
+  --tint2:light-dark(#2f7583,#1d4d58);
+  --tint3:light-dark(#43919e,#2a6471);
+  --glow:light-dark(#a9dcdc,#7fbcc0);
+  --warm:light-dark(#f2a98f,#d98d74);
+}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light!important}
+:root[data-mode=dark]{color-scheme:dark!important}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.wrap{width:100%;max-width:960px;margin-inline:auto;padding-inline:24px}
+header{position:relative;background:var(--band);color:var(--on);padding-top:clamp(40px,7vw,76px);overflow:hidden}
+header .wrap{position:relative}
+#sky{position:absolute;inset:0;width:100%;height:100%;transition:opacity .5s}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--band),transparent 75%);opacity:.8}
+header>.wrap,.bar{z-index:1}
+.bar{position:relative;margin-top:clamp(48px,8vw,92px);background:color-mix(in srgb,var(--band) 82%,transparent)}
+.bar .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px}
+.sky{display:flex;gap:18px}
+.sky button{border:0;padding:0;color:var(--onsoft)}
+.sky button:hover{color:var(--on)}
+.sky button:disabled{cursor:default}
+main{padding-top:36px}
+h1,h2,h3{font-family:"STIX Two Text",Georgia,serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(38px,6vw,54px);font-weight:600;line-height:1.05;margin:0}
+h1 a{color:inherit;text-decoration:none}
+h2{font-size:27px;font-weight:600;margin:44px 0 12px}
+h3{font-size:20px;font-weight:500;margin:20px 0 6px}
+h2+h3{margin-top:0}
+a{color:var(--across);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--up);outline-offset:3px}
+.sub,h1{text-shadow:0 0 3px var(--band),0 0 8px var(--band),0 0 8px var(--band)}
+.sub{color:var(--on);margin:10px 0 0}
+nav{display:flex;flex-wrap:wrap;gap:0 28px}
+nav a{color:var(--onsoft);text-decoration:none;padding:11px 0 9px;border-bottom:3px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--on)}
+nav a[aria-current]{border-bottom-color:var(--warm)}
+.banner{margin:0 0 36px}
+.banner canvas,.banner img{display:block;width:100%;height:300px;object-fit:cover}
+.banner canvas{cursor:crosshair;touch-action:pan-y}
+.banner #disks{height:380px}
+#phase-info{display:grid;align-items:end;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:8px;line-height:1.35}
+#phase-info b,#phase-info span{display:block}
+#phase-info span{font-size:16px;white-space:pre-wrap;font-variant-numeric:tabular-nums}
+.banner figcaption .pair button{white-space:nowrap}
+.scale{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;font-size:16px;margin-bottom:8px;white-space:pre-wrap;font-variant-numeric:tabular-nums}
+.bar-scale{display:flex;align-items:center;gap:8px}
+.bar-scale i{width:170px;height:13px;border:1px solid var(--ink);background:linear-gradient(90deg,#67001f,#b2182b,#d6604d,#f4a582,#fddbc7,#f7f7f7,#d1e5f0,#92c5de,#4393c3,#2166ac,#053061)}
+.pair{flex:none;display:flex;gap:8px}
+figcaption{display:flex;justify-content:space-between;align-items:center;gap:16px;color:var(--soft);font-size:15px;margin-top:8px}
+button{flex:none;font:inherit;font-size:15px;color:var(--soft);background:none;border:1px solid var(--line);border-radius:4px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{color:var(--ink);border-color:var(--ink)}
+.about{display:flex;gap:48px;align-items:flex-start;justify-content:space-between}
+.photo{flex:none;width:200px;aspect-ratio:1;object-fit:cover;border-radius:50%}
+.text>*{max-width:44rem}
+.text>.sim{max-width:none}
+.text>:first-child{margin-top:0}
+.gallery{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 24px}
+.text>.gallery{max-width:none}
+.gallery::after{content:"";flex:999 1 0}
+.gallery button{flex:1 1 auto;max-width:100%;height:222px;padding:0;border:0;overflow:hidden;cursor:zoom-in}
+.gallery img{display:block;width:100%;height:100%;object-fit:cover}
+.view{border:0;padding:0;max-width:94vw;background:#14181d;color:#f3efe6}
+.view::backdrop{background:rgb(10 12 15/.85)}
+.view img{display:block;margin:auto;max-width:94vw;max-height:82vh;max-height:82dvh}
+.view div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 14px}
+.view span{flex:1;font-size:16px}
+.view button{color:inherit;border-color:#59616b}
+.view button:hover{border-color:currentColor}
+.view button[hidden]{display:none}
+p{margin:0 0 14px}
+ul{margin:0 0 14px;padding-left:22px}
+li{margin-bottom:7px}
+li::marker{color:var(--up)}
+footer{display:flex;justify-content:space-between;align-items:center;gap:16px;border-top:1px solid var(--line);color:var(--soft);font-size:15px;margin-top:56px;padding:14px 0 32px;width:calc(100% - 48px);max-width:912px}
+@media(max-width:640px){
+  header::after{background:var(--band);opacity:.6}
+  .about{flex-direction:column-reverse;gap:24px}
+  .photo{width:150px}
+  .gallery button{height:auto;flex:0 0 100%}
+  .banner canvas,.banner img{height:240px}
+  .banner #disks{height:340px}
+  #phase-info b,#phase-info span{font-size:14px}
+  .banner figcaption{flex-wrap:wrap}
+}
+@media print{#sky,.bar,.banner,footer{display:none}}
+
+/* Interactive Ising model */
+.sim{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px 26px;margin:20px 0 28px;align-items:start}
+.field{display:block;width:100%;aspect-ratio:1;cursor:crosshair;image-rendering:pixelated;touch-action:pan-y}
+.plot{display:block;width:100%;height:190px;margin-top:14px}
+.panel{display:grid;gap:4px;font-size:15px}
+.panel label{margin-top:8px}
+.panel output{color:var(--soft)}
+.panel input{width:100%;height:32px;margin:0;accent-color:var(--across)}
+.panel input:focus-visible{outline:2px solid var(--up);outline-offset:2px}
+.buttons{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.two{grid-template-columns:1fr 1fr;margin-top:12px}
+.buttons button{color:var(--ink);padding:0 6px}
+.status{grid-column:1/-1;color:var(--soft);font-size:15px;min-height:1.6em;margin:0}
+@media(max-width:700px){.sim{grid-template-columns:minmax(0,1fr)}}
